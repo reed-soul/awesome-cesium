@@ -147,6 +147,7 @@ New to Cesium? Start here:
 
 - [zarr-cesium](https://github.com/noc-oi/zarr-cesium) - ![GitHub stars](https://img.shields.io/github/stars/noc-oi/zarr-cesium?style=flat&logo=github) CesiumJS providers for streaming Zarr environmental and geospatial data from cloud object stores.
 - [Cesium-GeoserverTerrainProvider](https://github.com/kaktus40/Cesium-GeoserverTerrainProvider) - GeoServer integration for various elevation data formats.
+- [copc-tileset-provider](https://github.com/kunyoungparkk/COPCTilesetProvider) - ![GitHub stars](https://img.shields.io/github/stars/kunyoungparkk/COPCTilesetProvider?style=flat&logo=github) Streams COPC point clouds into CesiumJS as runtime-generated 3D Tiles, with no pre-tiling.
 
 ### Material & Shader Effects
 
