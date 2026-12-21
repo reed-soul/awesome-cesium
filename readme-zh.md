@@ -147,6 +147,7 @@
 
 - [zarr-cesium](https://github.com/noc-oi/zarr-cesium) - ![GitHub stars](https://img.shields.io/github/stars/noc-oi/zarr-cesium?style=flat&logo=github) 从云对象存储流式加载 Zarr 环境与地理空间数据的 CesiumJS Provider.
 - [Cesium-GeoserverTerrainProvider](https://github.com/kaktus40/Cesium-GeoserverTerrainProvider) - GeoServer 集成，支持多种高程数据格式.
+- [copc-tileset-provider](https://github.com/kunyoungparkk/COPCTilesetProvider) - ![GitHub stars](https://img.shields.io/github/stars/kunyoungparkk/COPCTilesetProvider?style=flat&logo=github) 在运行时将 COPC 点云映射为 3D Tiles 并流式加载到 CesiumJS，无需预切片.
 
 ### 材质与着色器效果
 
