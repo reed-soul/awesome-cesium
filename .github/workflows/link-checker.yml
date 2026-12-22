@@ -61,8 +61,10 @@ jobs:
 
     - name: Check links in README
       run: |
-        markdown-link-check README.md --config .markdown-link-check.json
-        markdown-link-check readme-zh.md --config .markdown-link-check.json
+        status=0
+        markdown-link-check README.md --config .markdown-link-check.json || status=1
+        markdown-link-check readme-zh.md --config .markdown-link-check.json || status=1
+        exit $status
 
     - name: Check links in CONTRIBUTING
       run: |
