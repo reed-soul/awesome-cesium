@@ -181,6 +181,7 @@ Cesium 生态正在快速与 AI 系统集成。本节涵盖 MCP 服务器、Agen
 
 - [dc-sdk](https://github.com/dvt3d/dc-sdk) - ![GitHub stars](https://img.shields.io/github/stars/dvt3d/dc-sdk?style=flat&logo=github) 面向快速开发和部署的 WebGIS 应用框架.
 - [mars3d](https://github.com/marsgis/mars3d) - ![GitHub stars](https://img.shields.io/github/stars/marsgis/mars3d?style=flat&logo=github) Mars3D 平台，B/S 架构 3D 客户端开发.
+- [cesium_dev_kit](https://github.com/dengxiaoning/cesium_dev_kit) - ![GitHub stars](https://img.shields.io/github/stars/dengxiaoning/cesium_dev_kit?style=flat&logo=github) CesiumJS 工具包，支持标绘、量算、分析、地形编辑与特效；可按需引入的 ESM.
 
 ## 开源项目
 
